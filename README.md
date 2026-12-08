@@ -2,10 +2,6 @@
 
 A machine learning project that ranks bank transactions by money-laundering risk, so investigators can look at the riskiest ones first.
 
-> **Please note:** the data is synthetic (IBM's AML dataset). I treat the results as a proof of method, not as a promise of how this would perform inside a real bank.
-
----
-
 ## Why I built this
 
 Banks raise far more suspicious-transaction alerts than their investigators can ever check. So the useful question is not only "is this transaction suspicious?" but "which ones should we look at first?"
